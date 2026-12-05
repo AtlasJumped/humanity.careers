@@ -18,7 +18,7 @@ header.top{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.94);bac
 .logo{font:900 20px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-decoration:none;letter-spacing:-.02em}.logo i{font-style:normal;background:var(--sun);padding:2px 6px;border-radius:6px}
 nav.main{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto;font-weight:700;font-size:14.5px}
 nav.main a{text-decoration:none;padding:9px 11px;border-radius:999px}nav.main a:hover{background:#ebe3d2}
-.acct{display:flex;gap:6px}
+.acct{display:flex;gap:6px}.me{gap:9px;padding:0 16px 0 5px}.me i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--sun);color:var(--ink);font-weight:900}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font-weight:800;font-size:15px;cursor:pointer;text-decoration:none}
 .btn.pri{background:var(--ink);color:var(--paper)}.btn:hover{transform:translateY(-1px)}
 .hero{padding-block:56px 30px}
@@ -66,7 +66,7 @@ section{scroll-margin-top:72px}
 <header class="top"><div class="wrap bar">
 <a class="logo" href="#top" aria-label="humanity.careers, home">humanity<i>.careers</i></a>
 <nav class="main" aria-label="Sections"><a href="#candidates">Candidates</a><a href="#recruiters">Recruiters</a><a href="#managers">Hiring managers</a><a href="#owners">Business owners</a><a href="#tools">Tools</a><a href="#fix">Fix it</a></nav>
-<div class="acct"><button type="button" class="btn pri" data-hmr-signup>Sign up free</button><button type="button" class="btn" data-hmr-login>Log in</button></div>
+<div class="acct" id="acct"><button type="button" class="btn pri" data-hmr-signup>Sign up free</button><button type="button" class="btn" data-hmr-login>Log in</button></div>
 </div></header>
 
 <main id="top">
@@ -245,8 +245,13 @@ section{scroll-margin-top:72px}
   function saveRole(seat){try{var A=window.HMRAuth; if(!A||!A.user||!A.client||!seat) return; var m=A.user.user_metadata||{}; if(m.careers_seat===seat) return; A.client.auth.updateUser({data:{careers_seat:seat}})}catch(e){}}
   window.addEventListener('hmr-auth',function(){var s=get(); var A=window.HMRAuth; if(A&&A.user){var m=A.user.user_metadata||{}; if(!s&&m.careers_seat&&names[m.careers_seat]){set(m.careers_seat);apply(m.careers_seat,false)} else saveRole(s)}});
   apply(get(),false);
+  // once logged in, the top right shows the person's name and opens their account (Leo, 2026-12-05 12:59)
+  var acct=document.getElementById('acct'), out=acct.innerHTML;
+  function head(){var A=window.HMRAuth; if(A&&A.user){var n=A.name(); acct.textContent=''; var b=document.createElement('button'); b.type='button'; b.className='btn me'; b.setAttribute('data-hmr-login',''); b.setAttribute('aria-label','Logged in as '+n+'. Open your account'); var i=document.createElement('i'); i.textContent=n.charAt(0).toUpperCase(); b.appendChild(i); b.appendChild(document.createTextNode(n)); acct.appendChild(b);} else if(!acct.querySelector('[data-hmr-signup]')) acct.innerHTML=out;}
+  window.addEventListener('hmr-auth',head);
+  try{var tok=false; for(var k=0;k<localStorage.length;k++){var key=localStorage.key(k); if(/^sb-[a-z0-9]+-auth-token$/.test(key||'')) tok=true;} if(tok&&!window.HMRAuth){var sc=document.createElement('script'); sc.src='hmr-auth.js?v=2'; sc.async=true; sc.setAttribute('data-hmr-auth',''); document.head.appendChild(sc);}}catch(e){}
 })();
 </script>
-<script src="hmr-dock.js?v=6.11.0" data-site="humanity.careers" defer></script>
+<script src="hmr-dock.js?v=6.11.1" data-site="humanity.careers" defer></script>
 </body>
 </html>
