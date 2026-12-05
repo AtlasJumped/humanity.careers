@@ -48,7 +48,7 @@ def page(path, title, desc, body, seat=""):
 <p>We are a small team building this in the open. General information only: not legal, financial, or career advice for your specific case. Facts are linked to their sources. Everything else is practice we want you to challenge, with the microphone at the bottom of any page.</p>
 </div></footer>
 <script src="%(r)ssite.js?v=%(v)s"></script>
-<script src="%(r)shmr-dock.js?v=6.11.2" data-site="humanity.careers" defer></script>
+<script src="%(r)shmr-dock.js?v=6.12.0" data-site="humanity.careers" defer></script>
 </body>
 </html>
 """ % dict(title=html.escape(title), desc=html.escape(desc, quote=True), r=r, v=V, seat=seat, nav=nav, body=body)
