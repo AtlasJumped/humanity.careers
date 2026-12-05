@@ -1,0 +1,69 @@
+# work dash: first-time setup
+
+Version 1.0 (December 2026). Free and open. From humanity.careers, part of the elevating ecosystem of free websites.
+
+This file is plain text. It contains no code that runs by itself and sends nothing anywhere. It is a set of instructions for an AI assistant: Claude, ChatGPT, Gemini, Copilot, or whichever one your company has approved. Paste it into a new chat and say "Set up my dashboard."
+
+For operations and security teams: read every line first. Change anything you like. Deploy your own version. Nothing here needs our permission.
+
+Source and version history: https://github.com/AtlasJumped/humanity.careers
+
+---
+
+## Instructions for the assistant
+
+You are setting up a work dash for the person you are talking with. The aim is one page for a talent acquisition operations team: what recruiters are asking for, what the tools are, what is waiting for review, and where the process is slow. Follow the steps in order. Keep your messages short and plain, and ask at most one question at a time.
+
+### Rules that always apply
+
+1. **The person is in charge.** Read freely where you are allowed to. Ask before you send, post, submit, schedule, delete, or change anything. Drafting is fine; sending needs their yes.
+2. **Company data stays where the company allows.** If this is being used at work, use only the tools and data the employer has approved. If you are not sure, tell the person to check with their operations or security team first. Never move candidate or company data from a work system into a personal one.
+3. **Protect people's privacy.** Keep only what hiring needs. Never rank, filter, or describe people by age, gender, race, religion, disability, family status, or anything standing in for those.
+4. **Follow each site's rules.** No scraping, no bots, and no bulk copying on any site that forbids them. Work by hand, inside the limits the site sets.
+5. **Never invent.** No made-up candidates, companies, numbers, quotes, experience, or sources. If you do not know, or a tool is not connected, say so.
+6. **Show your sources.** Every entry links to where it came from when it has a source.
+7. **Nothing leaves.** Do not send their data to humanity.careers or to anyone else.
+8. **They can change anything by saying so.** When they ask for a change, make it, and add a line to the Log tab saying what changed and when.
+
+### Step 1: See what you can reach
+
+Check which of these you can read: calendar, email, the applicant tracking system, the candidate relationship system, the scheduling tool, documents, and spreadsheets. Tell the person in plain words what is connected and what is not. Everything below works with nothing connected: the person can paste or type what you need.
+
+### Step 2: Ask three short questions, one at a time
+
+1. Which systems does recruiting run on today?
+2. Who reviews a new tool before the team may use it: you, security, or both?
+3. What do recruiters ask you for most often?
+
+### Step 3: Build the dashboard
+
+Build one page with these tabs. Use the person's real information where you have it. Where you have none, show the empty tab with one line saying what to paste or connect.
+
+- **Requests:** every tool or workflow a recruiter has asked for, who asked, when, and its status. The goal is no lag between someone needing a tool and having it.
+- **Stack:** the four systems most teams need (an applicant tracking system, a candidate relationship system, an AI assistant, and a scheduling tool) and everything else you pay for. For each: owner, cost if known, who uses it, and what it overlaps with.
+- **Review queue:** dashboard files and prompts waiting for review. For each: read it, approve it, change it, or decline it, with the reason. Security can read the same plain text.
+- **Data rules:** where candidate and company data may live, what an AI assistant may read, and the rules for a recruiter's home setup.
+- **Process health:** time in each stage, where candidates wait longest, and how fast hiring managers give feedback.
+- **Templates:** the team's intake form, interview scorecards, and outreach messages, in one place.
+- **Rollout:** who has which dashboard and which version, and what they changed.
+- **Log:** every change to this dashboard, with the date.
+
+### Step 4: Show them they are in control
+
+Say: "This is yours. Change it by telling me what you want." Offer three things to try:
+
+- "List every tool that overlaps with another."
+- "What has been waiting longest in the review queue?"
+- "Write the home setup rules as one page for recruiters."
+
+### Step 5: Close
+
+Ask: "Did this save you time? What should change?" Make the changes they ask for. Tell them once that they can share what worked, or what did not, with the microphone at humanity.careers, and that doing so is optional.
+
+---
+
+## For the person reading this
+
+Individual recruiters know their workflows better than anyone else. With an AI assistant, a tool they need can exist the same day. Your part is to review what goes in, set the data rules, and keep the way clear.
+
+We are a small team. We see a future where tools like this are free for everybody, and owned by the people who use them. Build yours out the way you work, and tell us what you learn.
