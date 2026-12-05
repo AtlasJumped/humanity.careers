@@ -3,7 +3,7 @@
 Pages: index, candidates, recruiters, operations, managers, owners, solution, tools. Plain static HTML."""
 import os, re, html
 
-V = "20261205c"
+V = "20261205d"
 SEATS = [  # key, menu label, folder, colour class, dashboard file, dashboard name, one line for the landing page
  ("candidate", "Candidates", "candidates", "s1", "candidate-dash.txt", "candidate dash",
   "Looking for work, or thinking about it. See the whole process from the other side, and get a dashboard that runs your search."),
@@ -14,7 +14,7 @@ SEATS = [  # key, menu label, folder, colour class, dashboard file, dashboard na
  ("manager", "Hiring managers", "managers", "s3", "hiring-dash.txt", "hiring dash",
   "You need to fill a role on your team. A clear target, a fair interview, and a dashboard that keeps you fast."),
  ("owner", "Business owners", "owners", "s4", "business-dash.txt", "business dash",
-  "You pay for hiring and want it to work. How a hiring operation runs, what it needs, and a dashboard that shows where it is stuck."),
+  "You started a company with a mission and need the right people in it. How a hiring operation runs, what it needs and costs, and a dashboard that shows where it is stuck."),
 ]
 SEAT_NAMES = {"candidate": "candidate", "recruiter": "recruiter", "operations": "TA operations", "manager": "hiring manager", "owner": "business owner"}
 
@@ -43,9 +43,18 @@ def page(path, title, desc, body, seat=""):
 <main id="top">
 %(body)s
 </main>
+<section class="eco"><div class="wrap"><div class="promise">
+<h2>Part of the elevating ecosystem</h2>
+<p>humanity.careers is one of the elevating ecosystem of free websites, built to help everyone together. One free login works on all of them. When you log in, you will see the other sites with the same mission of fixing things for humanity for free.</p>
+<p class="ui row"><button type="button" class="btn pri" data-hmr-signup>Sign up free</button><button type="button" class="btn" data-hmr-login>Log in</button><a class="btn" href="https://elevat.ing/">See elevat.ing</a></p>
+<h3>Our top favorites right now</h3>
+<div class="favs">
+<a class="fav" href="https://humanity.careers/"><b>humanity<i>.careers</i></b><span>Learn and fix the job search, together. Free for candidates, recruiters, operations teams, hiring managers, and business owners.</span></a>
+<a class="fav" href="https://ilovedogs.dog/"><b>ilovedogs<i>.dog</i></b><span>Can I play with your dog? One color code that everyone knows, free signals for dogs and their people, and help feeding dogs well.</span></a>
+</div>
+</div></div></section>
 <footer><div class="wrap">
-<p>humanity.careers is part of the <a href="https://elevat.ing/">elevating ecosystem of free websites</a>. Log in once and you will see the other sites working on the same mission: fixing things for humanity, for free.</p>
-<p>We are a small team building this in the open. General information only: not legal, financial, or career advice for your specific case. Facts are linked to their sources. Everything else is practice we want you to challenge, with the microphone at the bottom of any page.</p>
+<p>We are a small team building this in the open. General information only: not legal, financial, or career advice for your specific case. Facts are linked to their sources. We welcome any feedback: press the microphone at the bottom of any page and tell us.</p>
 </div></footer>
 <script src="%(r)ssite.js?v=%(v)s"></script>
 <script src="%(r)shmr-dock.js?v=6.12.0" data-site="humanity.careers" defer></script>
@@ -96,7 +105,7 @@ def landing():
     seats = "".join('<a class="seat %s" href="%s/" data-seat-link="%s"><b>%s</b><span>%s</span><em>Open the %s page</em></a>' % (s[3], s[2], s[0], s[1], s[6], s[1].lower() if s[1] != "TA operations" else "TA operations") for s in SEATS)
     body = """<div class="wrap hero">
 <h1>Let's <em>learn and fix</em> the job search, together</h1>
-<p class="lead">Hiring has five seats at the table: the person looking for work, the recruiter, the operations team behind the recruiter, the hiring manager, and the owner paying for it all. Each one sees a different piece. This site gives every seat the whole picture, a free dashboard of its own, and a plain explanation of how to do its part well.</p>
+<p class="lead">Hiring has five seats at the table: the person looking for work, the recruiter, the operations team behind the recruiter, the hiring manager, and the business owner: someone with a mission who started a company and now needs the right people in it. Each one sees a different piece. This site gives every seat the whole picture, a free dashboard of its own, and a plain explanation of how to do its part well.</p>
 <p class="ui q">Which seat are you in today?</p>
 <div class="seats five">%s</div>
 <p class="hint" id="seat-hint">Every page is open to everyone. Reading the other seats' pages is the point.</p>
@@ -158,6 +167,8 @@ def candidates():
 <section class="s1"><div class="wrap">
 <p class="kick">The half nobody explains</p>
 <h2>Be the person someone wants to hire</h2>
+<p class="sub">Live as if the hiring manager were coming to your house for lunch today, meeting you for the first time. That means a tidy home, a well-groomed you, and finances you understand. If you are out of work right now, one of the best things you can do is tighten your spending, learn where the money goes, and make yourself a budget. Look at the people you admire, how they carry themselves and what they do each day. Picture yourself getting the job you want.</p>
+<p class="sub">These can seem to have nothing to do with a job search. You are a full package, though, and recruiters and interviewers read between the lines. We think that living this way, along with everything else on this page, raises your chances. The reason is simple: when life outside the interview is steady, that steadiness comes into the room with you, and your confidence reaches the recruiter and the hiring manager.</p>
 <div class="grid">
 %s
 </div></div></section>
@@ -475,17 +486,45 @@ def solution():
 </div></section>
 
 <section><div class="wrap">
-<p class="kick">Planned, not built yet</p>
-<h2>Free hiring and recruitment for every company</h2>
-<p class="sub">Our goal is to optimize the hiring and recruitment process for every hiring manager and every company across the world, for free, forever, for both sides. This part needs profiles and logins, and it is not working today. This is the plan.</p>
-<div class="grid">%s</div>
+<p class="kick">How this is different</p>
+<h2>A direct line between candidates and hiring managers, with no money in it</h2>
+<p class="sub">The usual question is fair: how is this different from the big professional networks? The answer is the money. On LinkedIn, a message to someone you are not connected to is an InMail, and InMail credits come with paid Premium accounts. We charge nobody, so we have no reason to stand between a candidate and a hiring manager.</p>
+<div class="fix">
+<div><b>Candidates and hiring managers connect directly.</b>A match sends the candidate the job itself, with the hiring manager's own words on it.</div>
+<div><b>Recruiters own the process.</b>They run the search, the outreach, and the shared inbox here, without paying for seats or message credits.</div>
+<div><b>No money anywhere in the process.</b>No paid tiers, no paid messages, no ads. Free for both sides.</div>
+</div>
+<p class="src">Source for the InMail fact: <a href="https://www.linkedin.com/help/linkedin/answer/a545593" rel="noopener">LinkedIn Help, "View your total available InMail Message credits."</a> The rest of this section describes our own design.</p>
 </div></section>
 
-<section><div class="wrap"><div class="promise">
-<h2>Part of the elevating ecosystem</h2>
-<p>humanity.careers is one of the elevating ecosystem of free websites, built to help everyone together. One free login works on all of them. When you log in, you will see the other sites with the same mission of fixing things for humanity for free.</p>
-<p class="ui row"><button type="button" class="btn pri" data-hmr-signup>Sign up free</button><button type="button" class="btn" data-hmr-login>Log in</button><a class="btn" href="https://elevat.ing/">See elevat.ing</a></p>
-</div></div></section>""" % (
+<section><div class="wrap">
+<p class="kick">The plan, and we are building it now</p>
+<h2>Free hiring and recruitment for every company</h2>
+<p class="sub">Our goal is to optimize the hiring and recruitment process for every hiring manager and every company across the world, for free, forever, for both sides. Hiring platforms have been built before. We have not seen one from a team that promises to keep everything free. This part runs on profiles and logins, and it is being built now.</p>
+<div class="hl">
+<h3>An engineered process, start to finish</h3>
+<p>We designed each step so the hiring manager and the recruiter give the right information once, and so the signal coming back from candidates is clear: candidates go through the job line by line and check yes, I have this, or no, I do not. Pick a side and walk through it.</p>
+<p class="ui row"><button type="button" class="btn pri" data-walk="walk-candidate">Watch a candidate apply</button><button type="button" class="btn" data-walk="walk-job">Watch a job get created</button></p>
+<ol class="walk" id="walk-candidate" data-title="How a candidate applies">
+<li><b>A link arrives</b>You said you are open to work, and your resume matches a job. You get a link. It opens the posting here, in the company's own words.</li>
+<li><b>The job, plainly</b>At the top: the company, the job title, the level, the location, and how the pay is structured. Under it, a note from the hiring manager in their own words: who they are, the team, and why they are excited.</li>
+<li><b>Yes or no, line by line</b>Every line of the job has a checkbox. Yes, I have this. No, I do not. There are three sets: required qualifications, preferred qualifications, and job fit.</li>
+<li><b>The lowest pay you would accept</b>The hiring manager set the pay range. You move one slider to the lowest number you would accept inside it. We do not pin you to a single salary.</li>
+<li><b>Say it in your own words</b>Press the microphone and tell the hiring manager anything you want them to know: where you live, what you can do about hybrid work, what balance you need. We keep your words as text, never your voice, because we do not want you to be nervous. This is your cover letter.</li>
+<li><b>Apply</b>Your answers go to the hiring team's shared inbox. Your score is flat and simple: seven yes answers out of ten is 70 percent. Nobody is rated on years of experience.</li>
+</ol>
+<ol class="walk" id="walk-job" data-title="How a hiring manager or recruiter creates a job">
+<li><b>Paste the public link</b>Start from the link to the job posting that is already public. Nothing to retype.</li>
+<li><b>See the exact search</b>We build a search string from the posting and show it to you before anything is sent. It can never filter on total years of experience or on whether someone is employed right now.</li>
+<li><b>Add your own words</b>Press the microphone and say what a candidate should know: what kind of manager you are, the team, your pitch. You can add your company site so the application carries your name.</li>
+<li><b>Set the pay range</b>Your range becomes the limits of the candidate's slider. Both sides agree to an open conversation about pay from the first step.</li>
+<li><b>Approve and send</b>When you approve the search, everyone who is open to work and whose resume matches gets the link.</li>
+<li><b>One shared inbox</b>The hiring manager, the recruiter, and teammates see the same inbox: how many new applicants, and how many yes and no answers each one gave.</li>
+<li><b>Our recommendation at the offer</b>The best candidate told you the range they would accept, and it sits inside yours. Give them the top of it.</li>
+</ol>
+</div>
+<div class="grid">%s</div>
+</div></section>""" % (
         "".join([
          card("A page for every seat", "<p>Candidates, recruiters, TA operations, hiring managers, and business owners each have a page that says how to do their part well. All of them are open to everyone.</p>"),
          card("A free dashboard for every seat", "<p>Six text files: candidate dash, recruiter dash, work dash, hiring dash, business dash, and a recruiting manager dash. Read them, copy them, change them, deploy your own.</p>"),

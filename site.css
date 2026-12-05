@@ -79,3 +79,29 @@ a.seat{text-decoration:none}.seat em{font:800 13.5px/1.2 system-ui,-apple-system
 @media (max-width:620px){.seats.five,.grid.two,.grid.four,.steps{grid-template-columns:1fr}.dash{padding:16px;box-shadow:5px 5px 0 var(--k,var(--ink))}}
 @media (prefers-reduced-motion:reduce){.seat:hover{transform:none}}
 
+
+/* Dec 5 (Leo, 14:19 recording): the page ends with the ecosystem box; top favorites; the engineered-process walk-throughs */
+.hmr-tier{display:none!important}
+.eco{padding-bottom:8px}
+.promise h3{margin:8px 0 0;font:900 15px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.favs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.fav{display:block;background:var(--card);border:2px solid var(--ink);border-radius:var(--r);padding:14px 16px;text-decoration:none;color:var(--ink)}
+.fav b{display:block;font:900 20px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.02em}.fav b i{font-style:normal;color:var(--muted)}
+.fav span{display:block;font-size:15.5px;line-height:1.45;margin-top:4px}.fav:hover{transform:translateY(-1px)}
+.hl{background:var(--card);border:2px solid var(--ink);border-radius:var(--r);padding:20px 22px;margin:0 0 16px}
+.hl h3{margin:0 0 6px;font:900 clamp(1.25rem,2.4vw,1.6rem)/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.02em}
+.hl p{margin:0 0 12px;max-width:74ch}
+ol.walk{margin:14px 0 0;padding-left:22px;display:grid;gap:8px}ol.walk li b{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.js ol.walk{display:none}
+.wk-veil{position:fixed;inset:0;z-index:99990;background:rgba(22,20,18,.72);display:flex;align-items:center;justify-content:center;padding:16px}
+.wk{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:22px;width:min(640px,100%);max-height:min(86vh,640px);display:flex;flex-direction:column;overflow:hidden;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wk-hd{display:flex;align-items:center;gap:10px;padding:12px 14px 12px 20px;border-bottom:1px solid var(--line)}.wk-hd b{flex:1;font-weight:900;font-size:16px}
+.wk-x{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:var(--card);font:900 20px/1 system-ui;cursor:pointer}
+.wk-bar{height:6px;background:var(--line)}.wk-bar i{display:block;height:100%;background:var(--ink);transition:width .25s}
+.wk-st{padding:22px 22px 8px;overflow:auto;min-height:210px}
+.wk-n{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;padding:0 10px;border-radius:999px;background:var(--sun);font-weight:900;margin-bottom:10px}
+.wk-st h4{margin:0 0 8px;font:900 clamp(1.3rem,3vw,1.7rem)/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.02em}
+.wk-st p{margin:0;font:400 17px/1.6 Georgia,"Iowan Old Style","Times New Roman",serif}
+.wk-ft{display:flex;gap:8px;align-items:center;padding:12px 16px 16px}.wk-ft span{flex:1;font-weight:700;color:var(--muted);font-size:14px}
+@media (max-width:620px){.favs{grid-template-columns:1fr}.wk-st{min-height:260px}}
+@media (prefers-reduced-motion:reduce){.wk-bar i{transition:none}}

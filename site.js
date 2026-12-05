@@ -31,6 +31,24 @@
     if(A&&A.user){var n=A.name(); acct.textContent=''; var b=d.createElement('button'); b.type='button'; b.className='btn me'; b.setAttribute('data-hmr-login',''); b.setAttribute('aria-label','Logged in as '+n+'. Open your account'); var i=d.createElement('i'); i.textContent=n.charAt(0).toUpperCase(); b.appendChild(i); b.appendChild(d.createTextNode(n)); acct.appendChild(b);
       var m=A.user.user_metadata||{}; if(!get('hc-seat')&&NAMES[m.careers_seat]) set('hc-seat',m.careers_seat); else saveSeat(); }
     else if(!acct.querySelector('[data-hmr-signup]')) acct.innerHTML=out; }
+  // Dec 5 (Leo, 14:19 recording): walk-throughs of the engineered process. A pop-up player, one step at a time. The person presses Next; nothing plays by itself.
+  d.documentElement.classList.add('js');
+  [].forEach.call(d.querySelectorAll('[data-walk]'),function(b){
+    b.addEventListener('click',function(){
+      var ol=d.getElementById(b.getAttribute('data-walk')); if(!ol) return;
+      var steps=[].map.call(ol.children,function(li){var t=li.querySelector('b'); return [t?t.textContent:'', (li.textContent||'').slice(t?t.textContent.length:0)];});
+      var n=0, veil=d.createElement('div'); veil.className='wk-veil';
+      veil.innerHTML='<div class="wk" role="dialog" aria-modal="true" aria-label="'+(ol.getAttribute('data-title')||'Walk-through')+'"><div class="wk-hd"><b></b><button type="button" class="wk-x" aria-label="Close">\u00d7</button></div><div class="wk-bar"><i></i></div><div class="wk-st" aria-live="polite"><span class="wk-n"></span><h4></h4><p></p></div><div class="wk-ft"><span></span><button type="button" class="btn wk-b">Back</button><button type="button" class="btn pri wk-f">Next</button></div></div>';
+      var q=function(s){return veil.querySelector(s)};
+      q('.wk-hd b').textContent=ol.getAttribute('data-title')||'';
+      function draw(){q('.wk-n').textContent=(n+1); q('.wk-st h4').textContent=steps[n][0]; q('.wk-st p').textContent=steps[n][1]; q('.wk-ft span').textContent='Step '+(n+1)+' of '+steps.length; q('.wk-bar i').style.width=((n+1)/steps.length*100)+'%'; q('.wk-b').disabled=n===0; q('.wk-f').textContent=n===steps.length-1?'Done':'Next'; q('.wk-st').scrollTop=0;}
+      function close(){d.removeEventListener('keydown',key,true); veil.remove(); try{b.focus()}catch(e){}}
+      function key(e){if(e.key==='Escape'){e.stopPropagation(); close();} else if(e.key==='ArrowRight'&&n<steps.length-1){n++;draw();} else if(e.key==='ArrowLeft'&&n>0){n--;draw();}}
+      q('.wk-x').addEventListener('click',close); q('.wk-b').addEventListener('click',function(){if(n>0){n--;draw();}});
+      q('.wk-f').addEventListener('click',function(){if(n<steps.length-1){n++;draw();}else close();});
+      d.addEventListener('keydown',key,true); d.body.appendChild(veil); draw(); try{q('.wk-f').focus()}catch(e){}
+    });
+  });
   window.addEventListener('hmr-auth',head);
   try{var tok=false; for(var k=0;k<localStorage.length;k++){if(/^sb-[a-z0-9]+-auth-token$/.test(localStorage.key(k)||'')) tok=true;} if(tok&&!window.HMRAuth&&!d.querySelector('script[data-hmr-auth]')){var sc=d.createElement('script'); sc.src=ROOT+'hmr-auth.js?v=2'; sc.async=true; sc.setAttribute('data-hmr-auth',''); d.head.appendChild(sc);}}catch(e){}
 })();

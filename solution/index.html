@@ -6,7 +6,7 @@
 <title>Our solution | humanity.careers</title>
 <meta name="description" content="What humanity.careers offers today, what is planned, and how full transparency and free tools fix the hiring process.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161412'/%3E%3Cpath d='M9 22V10m0 6h14m0-6v12' stroke='%23ffd23f' stroke-width='3.4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../site.css?v=20261205c">
+<link rel="stylesheet" href="../site.css?v=20261205d">
 </head>
 <body data-seat="solution" data-root="../">
 <header class="top"><div class="wrap bar">
@@ -41,23 +41,60 @@
 </div></section>
 
 <section><div class="wrap">
-<p class="kick">Planned, not built yet</p>
-<h2>Free hiring and recruitment for every company</h2>
-<p class="sub">Our goal is to optimize the hiring and recruitment process for every hiring manager and every company across the world, for free, forever, for both sides. This part needs profiles and logins, and it is not working today. This is the plan.</p>
-<div class="grid"><div class="card"><h3>Your resume, on your profile</h3><p>Add your resume and say whether you are open to work. Get honest feedback on it, with questions built from what it says.</p></div><div class="card"><h3>A job starts from its public link</h3><p>A hiring manager pastes the link to a public job posting. We show the exact search filter we will use, and it can never filter on years of experience or whether you are employed right now.</p></div><div class="card"><h3>One clean application</h3><p>People whose resumes match get a link to one application: the company, the job title, the level, the location, and how the pay is structured at the top, then a yes or no next to each line of the job.</p></div><div class="card"><h3>Say it in your own words</h3><p>A microphone to tell the hiring manager anything you want them to know. We keep your words as text, never your voice, because we do not want you to be nervous.</p></div><div class="card"><h3>The pay conversation, up front</h3><p>A slider where you set the lowest pay you would accept, inside the range for the job. The compensation conversation wastes many people's time. This ends it early.</p></div><div class="card"><h3>One hiring team</h3><p>Hiring managers, recruiters, and teammates work as one hiring team, with a shared inbox for applications.</p></div></div>
+<p class="kick">How this is different</p>
+<h2>A direct line between candidates and hiring managers, with no money in it</h2>
+<p class="sub">The usual question is fair: how is this different from the big professional networks? The answer is the money. On LinkedIn, a message to someone you are not connected to is an InMail, and InMail credits come with paid Premium accounts. We charge nobody, so we have no reason to stand between a candidate and a hiring manager.</p>
+<div class="fix">
+<div><b>Candidates and hiring managers connect directly.</b>A match sends the candidate the job itself, with the hiring manager's own words on it.</div>
+<div><b>Recruiters own the process.</b>They run the search, the outreach, and the shared inbox here, without paying for seats or message credits.</div>
+<div><b>No money anywhere in the process.</b>No paid tiers, no paid messages, no ads. Free for both sides.</div>
+</div>
+<p class="src">Source for the InMail fact: <a href="https://www.linkedin.com/help/linkedin/answer/a545593" rel="noopener">LinkedIn Help, "View your total available InMail Message credits."</a> The rest of this section describes our own design.</p>
 </div></section>
 
-<section><div class="wrap"><div class="promise">
+<section><div class="wrap">
+<p class="kick">The plan, and we are building it now</p>
+<h2>Free hiring and recruitment for every company</h2>
+<p class="sub">Our goal is to optimize the hiring and recruitment process for every hiring manager and every company across the world, for free, forever, for both sides. Hiring platforms have been built before. We have not seen one from a team that promises to keep everything free. This part runs on profiles and logins, and it is being built now.</p>
+<div class="hl">
+<h3>An engineered process, start to finish</h3>
+<p>We designed each step so the hiring manager and the recruiter give the right information once, and so the signal coming back from candidates is clear: candidates go through the job line by line and check yes, I have this, or no, I do not. Pick a side and walk through it.</p>
+<p class="ui row"><button type="button" class="btn pri" data-walk="walk-candidate">Watch a candidate apply</button><button type="button" class="btn" data-walk="walk-job">Watch a job get created</button></p>
+<ol class="walk" id="walk-candidate" data-title="How a candidate applies">
+<li><b>A link arrives</b>You said you are open to work, and your resume matches a job. You get a link. It opens the posting here, in the company's own words.</li>
+<li><b>The job, plainly</b>At the top: the company, the job title, the level, the location, and how the pay is structured. Under it, a note from the hiring manager in their own words: who they are, the team, and why they are excited.</li>
+<li><b>Yes or no, line by line</b>Every line of the job has a checkbox. Yes, I have this. No, I do not. There are three sets: required qualifications, preferred qualifications, and job fit.</li>
+<li><b>The lowest pay you would accept</b>The hiring manager set the pay range. You move one slider to the lowest number you would accept inside it. We do not pin you to a single salary.</li>
+<li><b>Say it in your own words</b>Press the microphone and tell the hiring manager anything you want them to know: where you live, what you can do about hybrid work, what balance you need. We keep your words as text, never your voice, because we do not want you to be nervous. This is your cover letter.</li>
+<li><b>Apply</b>Your answers go to the hiring team's shared inbox. Your score is flat and simple: seven yes answers out of ten is 70 percent. Nobody is rated on years of experience.</li>
+</ol>
+<ol class="walk" id="walk-job" data-title="How a hiring manager or recruiter creates a job">
+<li><b>Paste the public link</b>Start from the link to the job posting that is already public. Nothing to retype.</li>
+<li><b>See the exact search</b>We build a search string from the posting and show it to you before anything is sent. It can never filter on total years of experience or on whether someone is employed right now.</li>
+<li><b>Add your own words</b>Press the microphone and say what a candidate should know: what kind of manager you are, the team, your pitch. You can add your company site so the application carries your name.</li>
+<li><b>Set the pay range</b>Your range becomes the limits of the candidate's slider. Both sides agree to an open conversation about pay from the first step.</li>
+<li><b>Approve and send</b>When you approve the search, everyone who is open to work and whose resume matches gets the link.</li>
+<li><b>One shared inbox</b>The hiring manager, the recruiter, and teammates see the same inbox: how many new applicants, and how many yes and no answers each one gave.</li>
+<li><b>Our recommendation at the offer</b>The best candidate told you the range they would accept, and it sits inside yours. Give them the top of it.</li>
+</ol>
+</div>
+<div class="grid"><div class="card"><h3>Your resume, on your profile</h3><p>Add your resume and say whether you are open to work. Get honest feedback on it, with questions built from what it says.</p></div><div class="card"><h3>A job starts from its public link</h3><p>A hiring manager pastes the link to a public job posting. We show the exact search filter we will use, and it can never filter on years of experience or whether you are employed right now.</p></div><div class="card"><h3>One clean application</h3><p>People whose resumes match get a link to one application: the company, the job title, the level, the location, and how the pay is structured at the top, then a yes or no next to each line of the job.</p></div><div class="card"><h3>Say it in your own words</h3><p>A microphone to tell the hiring manager anything you want them to know. We keep your words as text, never your voice, because we do not want you to be nervous.</p></div><div class="card"><h3>The pay conversation, up front</h3><p>A slider where you set the lowest pay you would accept, inside the range for the job. The compensation conversation wastes many people's time. This ends it early.</p></div><div class="card"><h3>One hiring team</h3><p>Hiring managers, recruiters, and teammates work as one hiring team, with a shared inbox for applications.</p></div></div>
+</div></section>
+</main>
+<section class="eco"><div class="wrap"><div class="promise">
 <h2>Part of the elevating ecosystem</h2>
 <p>humanity.careers is one of the elevating ecosystem of free websites, built to help everyone together. One free login works on all of them. When you log in, you will see the other sites with the same mission of fixing things for humanity for free.</p>
 <p class="ui row"><button type="button" class="btn pri" data-hmr-signup>Sign up free</button><button type="button" class="btn" data-hmr-login>Log in</button><a class="btn" href="https://elevat.ing/">See elevat.ing</a></p>
+<h3>Our top favorites right now</h3>
+<div class="favs">
+<a class="fav" href="https://humanity.careers/"><b>humanity<i>.careers</i></b><span>Learn and fix the job search, together. Free for candidates, recruiters, operations teams, hiring managers, and business owners.</span></a>
+<a class="fav" href="https://ilovedogs.dog/"><b>ilovedogs<i>.dog</i></b><span>Can I play with your dog? One color code that everyone knows, free signals for dogs and their people, and help feeding dogs well.</span></a>
+</div>
 </div></div></section>
-</main>
 <footer><div class="wrap">
-<p>humanity.careers is part of the <a href="https://elevat.ing/">elevating ecosystem of free websites</a>. Log in once and you will see the other sites working on the same mission: fixing things for humanity, for free.</p>
-<p>We are a small team building this in the open. General information only: not legal, financial, or career advice for your specific case. Facts are linked to their sources. Everything else is practice we want you to challenge, with the microphone at the bottom of any page.</p>
+<p>We are a small team building this in the open. General information only: not legal, financial, or career advice for your specific case. Facts are linked to their sources. We welcome any feedback: press the microphone at the bottom of any page and tell us.</p>
 </div></footer>
-<script src="../site.js?v=20261205c"></script>
+<script src="../site.js?v=20261205d"></script>
 <script src="../hmr-dock.js?v=6.12.0" data-site="humanity.careers" defer></script>
 </body>
 </html>
