@@ -1,4 +1,4 @@
-/* ELV8 dash v1.11.2 (Dec 5): humanity.careers is live at its own address, so Places links there. Before that: v1.11.1 (Dec 5, Leo's 14:19 recording): Places lists the major initiatives of the elevating ecosystem of websites (live ones link; the rest say Coming). Before that: v1.11.0 (Dec 5, Leo's 12:59 recording): the dashboard closes only with its X, the DASH button, or Escape (no swipe-down close, which fired after scrolling inside it); it always fits the visible screen so the X is never under the browser bar; the studio keeps one size on every tab; picking a color keeps the palette row where it was; a palette also colors a layout. Before that: v1.10.2 (Dec 5): the ecosystem is written "elevating" in every visible line. Before that: v1.10.1 (Dec 5, Leo's 12:59 recording): the welcome tour waits for Next and never plays by itself; "DASH" names the button;
+/* ELV8 dash v1.11.3 (Dec 5, Leo 17:26): only elevat.ing, humanity.careers, ilovedogs.dog, and universemodel.ai are live; every other site in Places shows as Coming. Before that: v1.11.2 (Dec 5): humanity.careers is live at its own address, so Places links there. Before that: v1.11.1 (Dec 5, Leo's 14:19 recording): Places lists the major initiatives of the elevating ecosystem of websites (live ones link; the rest say Coming). Before that: v1.11.0 (Dec 5, Leo's 12:59 recording): the dashboard closes only with its X, the DASH button, or Escape (no swipe-down close, which fired after scrolling inside it); it always fits the visible screen so the X is never under the browser bar; the studio keeps one size on every tab; picking a color keeps the palette row where it was; a palette also colors a layout. Before that: v1.10.2 (Dec 5): the ecosystem is written "elevating" in every visible line. Before that: v1.10.1 (Dec 5, Leo's 12:59 recording): the welcome tour waits for Next and never plays by itself; "DASH" names the button;
    the parent or grandparent question has no "Both". Before that: v1.10.0 (Dec 5, with dock v6.11.0; Leo's Nov 28 reviews, recordings 2026-11-28T1138 and T1643):
    Log in and Sign up sit side by side at the top; once logged in the top says "Logged in as" and the username.
    Creating an account asks for a username (capital letters allowed). After logging in a Welcome page says what just happened.
@@ -652,19 +652,19 @@
     { h: 'elevat.ing', n: 'elevat.ing', d: 'The home of the elevating ecosystem of websites' },
     { h: 'humanity.careers', n: 'humanity.careers', d: 'Learn and fix the job search, together' },
     { h: 'ilovedogs.dog', n: 'ilovedogs.dog', d: 'Can I play with your dog? A color code everyone knows' },
-    { h: 'funsies.fun', n: 'funsies.fun', d: 'Games, toys, and a page you can wreck' },
-    { h: 'endgame.life', n: 'endgame.life', d: 'A look at life in 2036' },
-    { h: 'reactionapp.life', n: 'reactionapp.life', d: 'Watch anything, keep your best reactions' },
-    { h: 'claudebomb.com', n: 'claudebomb.com', d: 'Set up your free personal AI dashboard' },
+    { h: 'funsies.fun', n: 'funsies.fun', d: 'Games, toys, and a page you can wreck', soon: true },
+    { h: 'endgame.life', n: 'endgame.life', d: 'A look at life in 2036', soon: true },
+    { h: 'reactionapp.life', n: 'reactionapp.life', d: 'Watch anything, keep your best reactions', soon: true },
+    { h: 'claudebomb.com', n: 'claudebomb.com', d: 'Set up your free personal AI dashboard', soon: true },
     { h: 'couchhuddle.com', n: 'couchhuddle.com', d: 'Follow a football game together, even if you are new to it', soon: true },
     { h: 'neverendingstory.world', n: 'neverendingstory.world', d: 'A story that keeps growing', soon: true },
     { h: 'aiformyparents.com', n: 'aiformyparents.com', d: 'AI help for your parents', soon: true }
   ];
   if (HMRHOST) SITES = SITES.concat([
     { h: 'universemodel.ai', n: 'universemodel.ai', d: 'The Holistic Model of Reality' },
-    { h: 'hmrfamily.life', n: 'hmrfamily.life', d: 'The HMR family' },
-    { h: 'hmrfascia.life', n: 'hmrfascia.life', d: 'Connective tissue (often called fascia)' },
-    { h: 'chronomath.ai', n: 'chronomath.ai', d: 'The math and mechanics of universal intelligence' }
+    { h: 'hmrfamily.life', n: 'hmrfamily.life', d: 'The HMR family', soon: true },
+    { h: 'hmrfascia.life', n: 'hmrfascia.life', d: 'Connective tissue (often called fascia)', soon: true },
+    { h: 'chronomath.ai', n: 'chronomath.ai', d: 'The math and mechanics of universal intelligence', soon: true }
   ]);
   function places(b) {
     var hs = [].filter.call(doc.querySelectorAll('main h2, article h2, body h2, body h1'), function (h) { return !(h.closest && h.closest('[data-hmr-ui],.hmr-dock,[class^="hmr-"]')) && h.offsetParent !== null && (h.textContent || '').trim().length > 1; });

@@ -1,4 +1,4 @@
-/* ELV8 dock v6.12.2 (Dec 5): loads dash v1.11.2. Before that: v6.12.1 (Dec 5, Leo's 14:19 recording): the mic button in a big text box sits inside the box (the box's wrapper was a few pixels taller than the box). Before that: v6.12.0 (Dec 5, Leo's 12:59 recording): Stop ends the microphone for sure (stop, then abort, then unhook); a color palette picked in the studio now colors a layout too. Before that: v6.11.2 (Dec 5, Leo's 12:59 recording): the end-of-page line reads "elevating ecosystem of websites" with no heart. Before that: v6.11.1 (Dec 5, Leo's 12:59 recording): the centre button reads DASH. Before that: v6.11.0 (Dec 5, Leo's Nov 28 review, recording 2026-11-28T1138): loads dash v1.10 (Log in and Sign up side by side, "Logged in as" and the username,
+/* ELV8 dock v6.12.3 (Dec 5, Leo 17:26): loads dash v1.11.3; the Reaction App entry is off while that site is a placeholder. Before that: v6.12.2 (Dec 5): loads dash v1.11.2. Before that: v6.12.1 (Dec 5, Leo's 14:19 recording): the mic button in a big text box sits inside the box (the box's wrapper was a few pixels taller than the box). Before that: v6.12.0 (Dec 5, Leo's 12:59 recording): Stop ends the microphone for sure (stop, then abort, then unhook); a color palette picked in the studio now colors a layout too. Before that: v6.11.2 (Dec 5, Leo's 12:59 recording): the end-of-page line reads "elevating ecosystem of websites" with no heart. Before that: v6.11.1 (Dec 5, Leo's 12:59 recording): the centre button reads DASH. Before that: v6.11.0 (Dec 5, Leo's Nov 28 review, recording 2026-11-28T1138): loads dash v1.10 (Log in and Sign up side by side, "Logged in as" and the username,
    a Welcome page after logging in, two-step login, the welcome tour); the microphone's words are "Do us a big favor. Give us direction."
    (was ELV8 dock v6.10.2 (Nov 27, Leo's 17:57Z review, his latest word): ONE button standard on every site: React on the left, ELV8 in the middle, the mic on the right;
    no browser back / forward buttons and no layout choices or Shuffle. No "always free" line under the ribbon or in the mic window.
@@ -1160,8 +1160,8 @@
   // ------------------------------------------------------------------ Funsies menu
   var RECKEY = 'hmr-funsies-recent-v1', fzm = null, povEl = null, povT = 0;
   var PLAY = [
-    { id: 'smash', title: 'Fennsmash', sub: 'The smash game', url: 'https://claudebomb.com/smash/', ic: 'M5 19 15 9M12 4l8 8M4 12l3 3' },
-    { id: 'react', title: 'Reaction App', sub: 'Test your reactions', url: 'https://reactionapp.life/app/', ic: 'M12 3a9 9 0 1 0 .1 0zM8.5 10h.01M15.5 10h.01M8 15c2 2 6 2 8 0' }
+    { id: 'smash', title: 'Fennsmash', sub: 'The smash game', url: 'https://claudebomb.com/smash/', ic: 'M5 19 15 9M12 4l8 8M4 12l3 3' }
+    /* v6.12.3: the Reaction App entry is off while reactionapp.life is a placeholder (Leo, Dec 5 17:26). */
   ];
   // v6.9: the tensegrity simulation (Leo's name for it: "HMR Human Tensegrity Simulation") is listed only on the HMR sites; HMR stays hidden on the other family sites
   var HMRHOST = /(^|\.)(universemodel\.ai|hmrfamily\.life|hmrfascia\.life|hmr\.family|chronomath\.ai)$/i.test(location.hostname);
@@ -1502,7 +1502,7 @@
   // v6.5: the HMR button opens the HMR family experience dashboard (hmr-dash.js, same folder as this file, loaded on first press)
   var hmrBtn = mkPill('hmr-hmrbtn', 'hmr-hmr', 'DASH: open your elevating dashboard', '<span class="hmr-hmrt">DASH</span>');
   hmrBtn.title = 'DASH: your dashboard'; hmrBtn.setAttribute('aria-haspopup', 'dialog'); hmrBtn.setAttribute('aria-expanded', 'false'); hmrBtn.setAttribute('aria-controls', 'hmr-dash');
-  var DASHSRC = (function () { try { var u = new URL((script && script.src) || '', location.href); u.pathname = u.pathname.replace(/[^\/]*$/, 'hmr-dash.js'); u.search = '?v=6.12.2'; u.hash = ''; return u.toString(); } catch (e) { return ''; } })();
+  var DASHSRC = (function () { try { var u = new URL((script && script.src) || '', location.href); u.pathname = u.pathname.replace(/[^\/]*$/, 'hmr-dash.js'); u.search = '?v=6.12.3'; u.hash = ''; return u.toString(); } catch (e) { return ''; } })();
   var dashState = 0, dashWait = [];   // 0 not loaded, 1 loading, 2 ready, 3 failed
   function loadDash(cb) {
     if (window.HMRDash) { dashState = 2; if (cb) cb(); return; }
