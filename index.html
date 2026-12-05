@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>humanity.careers | Learn and fix the job search, together</title>
+<meta name="description" content="A free place where candidates, recruiters, hiring managers, and business owners learn how hiring works and help fix it. No ads. No paid tiers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161412'/%3E%3Cpath d='M9 22V10m0 6h14m0-6v12' stroke='%23ffd23f' stroke-width='3.4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#161412;--paper:#f6f1e7;--card:#fffdf8;--line:#d9d0bd;--muted:#5d564a;--sun:#ffd23f;--c1:#e4572e;--c2:#1f7a8c;--c3:#5b3f8f;--c4:#2e7d4f;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Iowan Old Style","Times New Roman",serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.ui,button,nav,summary,.tag{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:inherit;text-underline-offset:3px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--c2);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.logo{font:900 20px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-decoration:none;letter-spacing:-.02em}.logo i{font-style:normal;background:var(--sun);padding:2px 6px;border-radius:6px}
+nav.main{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto;font-weight:700;font-size:14.5px}
+nav.main a{text-decoration:none;padding:9px 11px;border-radius:999px}nav.main a:hover{background:#ebe3d2}
+.acct{display:flex;gap:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font-weight:800;font-size:15px;cursor:pointer;text-decoration:none}
+.btn.pri{background:var(--ink);color:var(--paper)}.btn:hover{transform:translateY(-1px)}
+.hero{padding-block:56px 30px}
+.hero h1{font-size:clamp(2.3rem,6.2vw,4.6rem);line-height:1.02;letter-spacing:-.035em;margin:0 0 18px;max-width:15ch}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.hero p.lead{font-size:clamp(1.1rem,2vw,1.35rem);max-width:60ch;margin:0 0 26px;color:#2b2722}
+.seats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 10px}
+.seat{text-align:left;border:2px solid var(--ink);border-radius:var(--r);background:var(--card);padding:16px 16px 18px;cursor:pointer;min-height:132px;display:flex;flex-direction:column;gap:6px;color:var(--ink);position:relative;overflow:hidden}
+.seat b{font:900 19px/1.15 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}.seat span{font:500 14.5px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--muted)}
+.seat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--k)}
+.seat[aria-pressed=true]{background:var(--k);color:#fff}.seat[aria-pressed=true] span{color:#fff}.seat[aria-pressed=true]::before{background:rgba(0,0,0,.25)}
+.s1{--k:var(--c1)}.s2{--k:var(--c2)}.s3{--k:var(--c3)}.s4{--k:var(--c4)}
+.hint{font:500 14.5px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--muted);margin:6px 0 0}
+section{padding:44px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.08;letter-spacing:-.025em;margin:0 0 6px}
+.kick{font:800 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k,var(--muted));margin:0 0 10px}
+.sub{max-width:68ch;margin:0 0 22px;color:#2b2722}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 18px 8px;border-top:6px solid var(--k,var(--ink))}
+.card h3{margin:0 0 8px;font-size:18.5px;line-height:1.2;letter-spacing:-.01em}
+.card p{margin:0 0 12px}.card ul,.card ol{margin:0 0 12px;padding-left:20px}.card li{margin:0 0 7px}
+.src{font:500 13px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+code,.str{font:600 13.5px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#efe7d6;border-radius:8px}
+code{padding:1px 5px}.str{display:block;padding:10px 12px;margin:0 0 10px;white-space:pre-wrap;word-break:break-word;border:1px solid var(--line)}
+.copy{font:800 12.5px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;border:1px solid var(--ink);background:var(--card);border-radius:999px;min-height:32px;padding:0 12px;cursor:pointer;margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font:500 15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#ebe3d2;font-weight:800}tr:last-child td{border-bottom:0}
+.tag{display:inline-block;font-weight:800;font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.tag.f{color:var(--c4)}.tag.p{color:var(--c1)}.tag.m{color:var(--c2)}
+.tw{overflow-x:auto;border-radius:var(--r)}
+.fix{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.fix div{background:var(--ink);color:var(--paper);border-radius:var(--r);padding:16px 18px}.fix b{display:block;font:900 17px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--sun);margin-bottom:4px}
+.promise{background:var(--sun);border-radius:var(--r);padding:22px;display:grid;gap:10px}
+.promise h2{margin:0;font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-.02em}
+footer{padding:30px 0 120px;font:500 14px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--muted);border-top:1px solid var(--line)}
+[data-seat][hidden],.btn[hidden]{display:none}
+section{scroll-margin-top:72px}
+.all{margin-top:8px}
+@media (max-width:900px){.seats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){body{font-size:16.5px}.grid,.fix{grid-template-columns:1fr}.seats{grid-template-columns:1fr}.seat{min-height:0}header.top{position:static}section{scroll-margin-top:8px}.bar{min-width:0}nav.main{order:3;width:100%;min-width:0;max-width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}nav.main a{white-space:nowrap}.acct{margin-left:auto}.hero{padding-top:34px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="logo" href="#top" aria-label="humanity.careers, home">humanity<i>.careers</i></a>
+<nav class="main" aria-label="Sections"><a href="#candidates">Candidates</a><a href="#recruiters">Recruiters</a><a href="#managers">Hiring managers</a><a href="#owners">Business owners</a><a href="#tools">Tools</a><a href="#fix">Fix it</a></nav>
+<div class="acct"><button type="button" class="btn pri" data-hmr-signup>Sign up free</button><button type="button" class="btn" data-hmr-login>Log in</button></div>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+<h1>Let's <em>learn and fix</em> the job search, together</h1>
+<p class="lead">Hiring has four seats at the table: the person looking for work, the recruiter, the hiring manager, and the owner paying for it all. Each one sees a different piece. This site puts the whole picture in one free place, so every seat can learn what the others are doing and why.</p>
+<p class="ui" style="font-weight:800;margin:0 0 8px">Which seat are you in today?</p>
+<div class="seats" role="group" aria-label="Choose your seat">
+<button type="button" class="seat s1" data-pick="candidate" aria-pressed="false"><b>Candidate</b><span>I am looking for work, or thinking about it.</span></button>
+<button type="button" class="seat s2" data-pick="recruiter" aria-pressed="false"><b>Recruiter</b><span>I find people and guide them through hiring.</span></button>
+<button type="button" class="seat s3" data-pick="manager" aria-pressed="false"><b>Hiring manager</b><span>I need to fill a role on my team.</span></button>
+<button type="button" class="seat s4" data-pick="owner" aria-pressed="false"><b>Business owner</b><span>I pay for hiring and want it to work.</span></button>
+</div>
+<p class="hint" id="seat-hint">Pick one and the page shows that seat first. You can read every seat. That is the point.</p>
+<p class="all"><button type="button" class="btn" id="show-all" hidden>Show every seat</button></p>
+</div>
+
+<section id="candidates" data-seat="candidate" class="s1"><div class="wrap">
+<p class="kick">For candidates</p>
+<h2>What happens after you hit apply</h2>
+<p class="sub">Most of the stress in a job search comes from not knowing what is happening on the other side. Here is the other side.</p>
+<div class="grid">
+<div class="card"><h3>The path your application takes</h3>
+<ol><li><b>It lands in a tracking system.</b> A recruiter reads applications there and decides who moves on, often with many applications and little time for each.</li><li><b>Recruiter screen.</b> A short call to check the basics: can you do the work, do you want this job, and do pay and location line up.</li><li><b>Hiring manager interview.</b> The person you would work for decides whether you can do the job.</li><li><b>Team interviews.</b> Others check specific skills and how you work with people.</li><li><b>Offer.</b> The recruiter usually delivers it and handles the back and forth.</li></ol>
+<p>The recruiter is your guide through all of it. Ask them what comes next and when. A good one will tell you.</p></div>
+<div class="card"><h3>Make the first screen easy to pass</h3>
+<ul><li>Put your most recent, most relevant work at the top. Say what you did and what changed because of it.</li><li>Use the words the job posting uses for the same skill. Recruiters search by those words.</li><li>Lead each line with what you did, then the result. Numbers help when they are true.</li><li>One clean page or two. Plain layout. A recruiter should find your last job title in three seconds.</li><li>Keep your profile on job sites current. Recruiters search there for people who never applied.</li></ul></div>
+<div class="card"><h3>Answer interview questions with a story</h3>
+<p>Many interviewers ask about things you have done before ("Tell me about a time when..."). A clear way to answer is to cover three things: the <b>situation or task</b> you faced, the <b>action</b> you took, and the <b>result</b>.</p>
+<ul><li>Prepare five or six real stories before the interview. Most questions can be answered with one of them.</li><li>Say "I" for what you did. The interviewer is hiring you, not your team.</li><li>End on the result, and what you learned if it went badly.</li></ul>
+<p class="src">Source: the U.S. Office of Personnel Management describes this situation or task, action, result model in its <a href="https://www.opm.gov/frequently-asked-questions/assessment-policy-faq/structured-interviews/how-do-i-create-structured-interview-questions/">guidance on structured interview questions</a>.</p></div>
+<div class="card"><h3>How to work with a recruiter</h3>
+<ul><li>Tell them your real pay range and your real timeline. They can only fight for what they know.</li><li>Ask: what does the hiring manager care about most? What are the interview steps? When will I hear back?</li><li>If you have another offer or a deadline, say so right away. It often speeds things up.</li><li>An in-house recruiter works for the employer. An agency recruiter is paid by the employer when you are hired. Neither should ever charge you.</li></ul></div>
+<div class="card"><h3>Questions worth asking them</h3>
+<ul><li>What would a great first ninety days look like in this role?</li><li>Why is this role open?</li><li>How does the team decide what to work on?</li><li>What is hard about this job that the posting does not say?</li><li>What are the next steps, and when should I expect to hear?</li></ul></div>
+<div class="card"><h3>After the interview</h3>
+<ul><li>Send a short thank-you the same day. Mention one specific thing you talked about.</li><li>If the date they gave you passes, follow up once with the recruiter. Silence usually means a slow process, not a decision.</li><li>If it is a no, ask the recruiter for one thing you could do better. Not everyone can answer, but some will.</li><li>Keep applying until you have signed an offer.</li></ul></div>
+</div></div></section>
+
+<section id="recruiters" data-seat="recruiter" class="s2"><div class="wrap">
+<p class="kick">For recruiters</p>
+<h2>Source well, write well, treat people well</h2>
+<p class="sub">The craft, from the first intake call to a search you can run from your kitchen table.</p>
+<div class="grid">
+<div class="card"><h3>Start with a real intake</h3>
+<ul><li>Ask the hiring manager for the three things this person must be able to do in the first six months. Everything else is a nice-to-have.</li><li>Get two or three example profiles: "more like this, less like that."</li><li>Agree on pay range, location rules, interview steps, and how fast feedback comes back.</li><li>Write it down and send it back to the manager. That page is your search plan.</li></ul></div>
+<div class="card"><h3>Boolean, the short version</h3>
+<p>LinkedIn search reads five things: <code>AND</code>, <code>OR</code>, <code>NOT</code>, quotation marks for an exact phrase, and parentheses for grouping. It works through them in that order of strength: quotes first, then parentheses, then NOT, then AND, then OR.</p>
+<ul><li>Put every list of alternatives in parentheses: <code>(recruiter OR sourcer)</code>.</li><li>Put job titles of two or more words in straight quotes.</li><li>If a search acts strangely, the usual cause is an OR list without parentheses.</li></ul>
+<p class="src">Source: <a href="https://www.linkedin.com/help/linkedin/answer/75814">LinkedIn Help, "Use Boolean search on LinkedIn."</a> Other sites have their own rules, so check each one's help page.</p></div>
+<div class="card"><h3>A string you can adapt</h3>
+<p>Build it in three blocks joined by AND: titles, must-have skills, and what to leave out.</p>
+<span class="str" id="b1">("software engineer" OR "software developer" OR "backend engineer") AND (Python OR Django) AND (AWS OR "Amazon Web Services") NOT (intern OR student OR recruiter)</span>
+<button type="button" class="copy" data-copy="b1">Copy</button>
+<ul><li>Add synonyms inside a block to widen it. Add a new AND block to narrow it.</li><li>Leave out "recruiter" when you search for a skill. Recruiters list the skills they hire for.</li><li>Start wide, read twenty results, then tighten.</li></ul></div>
+<div class="card"><h3>Sourcing people with security clearances</h3>
+<p>Know the ground rules before you search.</p>
+<ul><li>There are three clearance levels: Confidential, Secret, and Top Secret. Some work also needs special approval for SCI or SAP access.</li><li>A person cannot apply for a clearance alone. The employer decides the job needs one, and then the person is processed.</li><li>A contractor cannot grant, deny, or revoke a clearance. The Government does.</li><li>So ask candidates for their level and whether it is active, and leave checking it to your Facility Security Officer. Never ask what they worked on.</li></ul>
+<span class="str" id="b2">("TS/SCI" OR "Top Secret" OR "TS SCI" OR "active secret" OR "secret clearance") AND ("systems administrator" OR "sysadmin") AND (Linux OR RHEL)</span>
+<button type="button" class="copy" data-copy="b2">Copy</button>
+<p class="src">Source for the rules: <a href="https://www.dcsa.mil/mc/pv/fso/faqs">Defense Counterintelligence and Security Agency, FAQs for Facility Security Officers</a>. The search string is our example.</p></div>
+<div class="card"><h3>Outreach people answer</h3>
+<ul><li>First line: why you picked them. One real detail from their profile.</li><li>Second: the job in one sentence, with the pay range if you can share it.</li><li>Third: one easy ask. "Open to a fifteen minute call this week?"</li><li>Keep it under a hundred words. Follow up twice, a few days apart, then stop.</li><li>Answer everyone who answers you, including the people you turn down.</li></ul></div>
+<div class="card"><h3>Sourcing from home with free tools</h3>
+<ul><li><b>A free tracker</b> to hold your candidates and notes (see <a href="#tools">Tools</a>).</li><li><b>Free search</b> on the big professional and job sites, using the Boolean above.</li><li><b>A spreadsheet</b> of your strings: what you searched, where, and what worked.</li><li><b>A calendar link</b> so candidates book themselves.</li></ul>
+<p><b>Stay inside each site's rules.</b> Search by hand, do not run scrapers or bots against a site that forbids them, and do not copy out data in bulk. Free tiers have limits on purpose. If you hit one, that is the signal to pay or to slow down, not to work around it.</p></div>
+</div></div></section>
+
+<section id="managers" data-seat="manager" class="s3"><div class="wrap">
+<p class="kick">For hiring managers</p>
+<h2>Your recruiter is a partner, not a vending machine</h2>
+<p class="sub">The fastest way to a great hire is a clear target and quick, honest feedback.</p>
+<div class="grid">
+<div class="card"><h3>Before the search starts</h3>
+<ul><li>Name the three outcomes this person must deliver. Write the posting from those, not from the last posting.</li><li>Split your list into must-have and nice-to-have. Every extra must-have shrinks the pool.</li><li>Tell your recruiter the pay range, who decides, and what would make you say yes on the spot.</li><li>Block interview time on your calendar now, before there are candidates.</li></ul></div>
+<div class="card"><h3>Interview the same way every time</h3>
+<p>Ask every candidate the same job-related questions and score the answers against the same standard. Interviews with more structure are better at predicting who will do the job well, raters agree with each other more, and the results are fairer across groups.</p>
+<ul><li>Write the questions from the job's real tasks.</li><li>Decide what a strong answer sounds like before the first interview.</li><li>Have each interviewer score alone, then compare.</li></ul>
+<p class="src">Source: <a href="https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/structured-interviews/">U.S. Office of Personnel Management, "Structured Interviews."</a></p></div>
+<div class="card"><h3>Feedback is the fuel</h3>
+<ul><li>Answer every submitted candidate within a day or two, with a reason. "Not enough depth in X" teaches your recruiter where to aim. "Not a fit" teaches nothing.</li><li>If the first three candidates all miss, the target is unclear. Meet again and reset it.</li><li>Good candidates have other offers. Slow feedback is the most common way to lose them.</li></ul></div>
+<div class="card"><h3>Close the candidate you want</h3>
+<ul><li>Tell the candidate yourself why you want them. It lands differently coming from the future boss.</li><li>Let the recruiter handle the numbers. Tell them your limits before the offer goes out.</li><li>Stay in touch between the signed offer and the first day.</li></ul></div>
+</div></div></section>
+
+<section id="owners" data-seat="owner" class="s4"><div class="wrap">
+<p class="kick">For business owners</p>
+<h2>How a hiring operation actually runs</h2>
+<p class="sub">Talent acquisition is a small production line. Knowing its parts tells you where the money and the delays are.</p>
+<div class="grid">
+<div class="card"><h3>Who does what</h3>
+<ul><li><b>Sourcer:</b> finds people who have not applied and starts the conversation.</li><li><b>Recruiter:</b> runs the search with the hiring manager and guides candidates from first call to offer.</li><li><b>Coordinator:</b> schedules interviews and keeps candidates informed.</li><li><b>Recruiting operations:</b> owns the tracking system, the reports, and the process.</li><li><b>Hiring manager:</b> defines the job and makes the decision.</li></ul><p>In a small company one person may do all five.</p></div>
+<div class="card"><h3>Three ways to get recruiting done</h3>
+<ul><li><b>In-house:</b> recruiters on your payroll. Best when you hire steadily.</li><li><b>Agency:</b> an outside firm. <i>Contingency</i> means you pay only when their candidate is hired. <i>Retained</i> means you pay them to run the search, usually for senior or hard roles.</li><li><b>Outsourced team:</b> a provider runs some or all of your recruiting as a service.</li></ul><p>Many companies mix them: in-house for most roles, an agency for the few they cannot fill.</p></div>
+<div class="card"><h3>The few numbers worth watching</h3>
+<ul><li><b>Time to fill:</b> days from opening a job to an accepted offer.</li><li><b>Stage pass rates:</b> how many candidates move from each step to the next. A sharp drop shows where the process is broken.</li><li><b>Offer acceptance:</b> how often your offers are taken.</li><li><b>Source of hire:</b> where your hires came from, so you spend there.</li><li><b>Still here after a year:</b> the only measure of whether it was a good hire.</li></ul></div>
+<div class="card"><h3>What you need on day one</h3>
+<ul><li>A tracking system, even a free one, so no candidate is lost in someone's inbox.</li><li>A written process: the steps, who decides, and how fast each step should move.</li><li>The same interview questions for everyone applying to the same job.</li><li>Know the hiring laws where you operate. In the United States, the <a href="https://www.eeoc.gov/employers">Equal Employment Opportunity Commission's page for employers</a> is the place to start. This site is not legal advice.</li></ul></div>
+</div></div></section>
+
+<section id="tools"><div class="wrap">
+<p class="kick">For every seat</p>
+<h2>The tools, and what they are for</h2>
+<p class="sub">We take no money from any of these and we do not rank them. "Free plan" means the maker offers one; every free plan has limits, and prices change, so check the maker's own page.</p>
+<div class="tw"><table>
+<thead><tr><th>Tool</th><th>What it is for</th><th>Cost</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.linkedin.com/">LinkedIn</a></td><td>The largest professional network. Candidates keep a profile; recruiters search it.</td><td><span class="tag m">Free and paid</span></td></tr>
+<tr><td><a href="https://www.indeed.com/">Indeed</a></td><td>Job search for candidates; job posts and a resume database for employers.</td><td><span class="tag m">Free and paid</span></td></tr>
+<tr><td><a href="https://www.usajobs.gov/">USAJOBS</a></td><td>The U.S. federal government's official job site.</td><td><span class="tag f">Free</span></td></tr>
+<tr><td><a href="https://www.clearancejobs.com/">ClearanceJobs</a></td><td>A career network for people with U.S. security clearances and the employers who hire them.</td><td><span class="tag m">Free and paid</span></td></tr>
+<tr><td><a href="https://wellfound.com/">Wellfound</a></td><td>Startup jobs, with a tracker and job posts for small companies.</td><td><span class="tag f">Free plan</span></td></tr>
+<tr><td><a href="https://www.zoho.com/recruit/">Zoho Recruit</a></td><td>A candidate tracking system for solo recruiters and small teams.</td><td><span class="tag f">Free plan</span></td></tr>
+<tr><td><a href="https://breezy.hr/">Breezy HR</a></td><td>A tracking system that also sends one job out to many job boards.</td><td><span class="tag f">Free plan</span></td></tr>
+<tr><td><a href="https://www.pin.com/">Pin</a>, <a href="https://juicebox.ai/">Juicebox</a></td><td>Search for candidates by describing them in plain words.</td><td><span class="tag f">Free plan</span></td></tr>
+<tr><td><a href="https://hireez.com/">hireEZ</a>, <a href="https://www.seekout.com/">SeekOut</a>, <a href="https://www.gem.com/">Gem</a></td><td>Sourcing across many sites at once, with outreach and reporting, for recruiting teams.</td><td><span class="tag p">Paid</span></td></tr>
+<tr><td><a href="https://calendly.com/">Calendly</a></td><td>A link that lets candidates book a time on your calendar.</td><td><span class="tag f">Free plan</span></td></tr>
+<tr><td><a href="https://www.testgorilla.com/">TestGorilla</a></td><td>Skills tests to send before interviews.</td><td><span class="tag f">Free plan</span></td></tr>
+<tr><td><a href="https://www.metaview.ai/">Metaview</a></td><td>Writes up interview notes so the interviewer can listen.</td><td><span class="tag f">Free plan</span></td></tr>
+</tbody></table></div>
+<p class="hint">Cost labels come from published 2026 reviews of these tools, not from our own testing. Tell us what is wrong or missing with the microphone at the bottom of the page.</p>
+</div></section>
+
+<section id="fix"><div class="wrap">
+<p class="kick">The mission</p>
+<h2>What is broken, and how we fix it</h2>
+<p class="sub">These are the complaints each seat makes about the others. Most of them are the same problem seen from two sides: nobody can see the whole process. Tell us yours.</p>
+<div class="fix">
+<div><b>"I applied and heard nothing."</b>Candidates deserve an answer. Recruiters often have more applicants than hours. We will collect the simple habits and free tools that let a recruiter answer everyone.</div>
+<div><b>"The posting does not say what the job is."</b>Vague postings waste everyone's time. We will publish a plain template: the three outcomes, the pay range, and the steps.</div>
+<div><b>"My recruiter keeps sending the wrong people."</b>That is almost always an unclear target. The intake page above is the fix, and we will keep improving it with you.</div>
+<div><b>"Hiring takes forever and I cannot tell why."</b>Owners rarely see the stage-by-stage numbers. We will build a free, simple way to see them.</div>
+</div>
+</div></section>
+
+<section><div class="wrap"><div class="promise">
+<h2>Free for every seat, for good</h2>
+<p style="margin:0;max-width:70ch">One free login for candidates, recruiters, hiring managers, and business owners. No ads. No paid tiers. The same access for everybody. Your login is the same one that works across the elevat.ing family of websites.</p>
+<p class="ui" style="margin:0;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn pri" data-hmr-signup>Sign up free</button><button type="button" class="btn" data-hmr-login>Log in</button></p>
+<p class="hint" id="role-note" style="margin:0;color:#3d3520"></p>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+<p>humanity.careers is one of the <a href="https://elevat.ing/">elevat.ing family of websites</a>. We are a small team building this in the open. General information only: not legal, financial, or career advice for your specific case.</p>
+<p>First draft, December 5, 2026. Facts are linked to their sources. Everything else is practice we want you to challenge.</p>
+</div></footer>
+
+<script>
+(function(){
+  var KEY='hc-seat', names={candidate:'candidate',recruiter:'recruiter',manager:'hiring manager',owner:'business owner'};
+  var picks=[].slice.call(document.querySelectorAll('[data-pick]')), secs=[].slice.call(document.querySelectorAll('[data-seat]'));
+  var hint=document.getElementById('seat-hint'), all=document.getElementById('show-all'), note=document.getElementById('role-note');
+  function get(){try{return localStorage.getItem(KEY)||''}catch(e){return ''}}
+  function set(v){try{v?localStorage.setItem(KEY,v):localStorage.removeItem(KEY)}catch(e){}}
+  function apply(seat,jump){
+    picks.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-pick')===seat?'true':'false')});
+    var main=document.querySelector('main'), tools=document.getElementById('tools');
+    if(seat&&names[seat]){
+      var first=document.querySelector('[data-seat="'+seat+'"]');
+      main.insertBefore(first,secs.filter(function(s){return s!==first&&s.parentNode===main})[0]||tools);
+      hint.textContent='Showing the '+names[seat]+' seat first. The other three are right below it.';
+      all.hidden=false; note.textContent='When you sign up, we will set your seat to '+names[seat]+'. You can change it any time by picking another seat at the top.';
+      if(jump){try{first.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}catch(e){first.scrollIntoView()}}
+    } else {
+      secs.forEach(function(s){main.insertBefore(s,tools)});
+      hint.textContent='Pick one and the page shows that seat first. You can read every seat. That is the point.'; all.hidden=true; note.textContent='';
+    }
+    saveRole(seat);
+  }
+  picks.forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-pick'); set(v); apply(v,true)})});
+  all.addEventListener('click',function(){set(''); apply('',false); document.getElementById('top').scrollIntoView()});
+  [].forEach.call(document.querySelectorAll('[data-copy]'),function(b){b.addEventListener('click',function(){var t=document.getElementById(b.getAttribute('data-copy')).textContent;function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)}
+    try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){}})});
+  // the seat goes with the account once the person is logged in (shared elevat.ing family login)
+  function saveRole(seat){try{var A=window.HMRAuth; if(!A||!A.user||!A.client||!seat) return; var m=A.user.user_metadata||{}; if(m.careers_seat===seat) return; A.client.auth.updateUser({data:{careers_seat:seat}})}catch(e){}}
+  window.addEventListener('hmr-auth',function(){var s=get(); var A=window.HMRAuth; if(A&&A.user){var m=A.user.user_metadata||{}; if(!s&&m.careers_seat&&names[m.careers_seat]){set(m.careers_seat);apply(m.careers_seat,false)} else saveRole(s)}});
+  apply(get(),false);
+})();
+</script>
+<script src="hmr-dock.js?v=6.11.0" data-site="humanity.careers" defer></script>
+</body>
+</html>
