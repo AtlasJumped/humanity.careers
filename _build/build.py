@@ -58,9 +58,9 @@ def page(path, title, desc, body, seat=""):
 </div></footer>
 <script src="%(r)ssite.js?v=%(v)s"></script>
 <script src="%(r)shmr-dock.js?v=6.12.3" data-site="humanity.careers" defer></script>
-</body>
+%(gate)s</body>
 </html>
-""" % dict(title=html.escape(title), desc=html.escape(desc, quote=True), r=r, v=V, seat=seat, nav=nav, body=body)
+""" % dict(title=html.escape(title), desc=html.escape(desc, quote=True), r=r, v=V, seat=seat, nav=nav, body=body, gate=('' if path else '<link rel="stylesheet" href="https://elevat.ing/css/gate.css?v=5">\n<script src="https://elevat.ing/js/gate.js?v=5"></script>\n'))
     txt = re.sub(r"<script.*?</script>|<style.*?</style>", "", out, flags=re.S)
     assert "–" not in txt and "—" not in txt, path
     assert not re.search(r"[.>]\s+And\s", txt), path
