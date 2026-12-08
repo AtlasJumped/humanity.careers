@@ -57,10 +57,10 @@ def page(path, title, desc, body, seat=""):
 <p>We are a small team building this in the open. General information only: not legal, financial, or career advice for your specific case. Facts are linked to their sources. We welcome any feedback: press the microphone at the bottom of any page and tell us.</p>
 </div></footer>
 <script src="%(r)ssite.js?v=%(v)s"></script>
-<script src="%(r)shmr-dock.js?v=6.12.3" data-site="humanity.careers" defer></script>
+<script src="%(r)shmr-dock.js?v=6.12.5" data-site="humanity.careers" defer></script>
 %(gate)s</body>
 </html>
-""" % dict(title=html.escape(title), desc=html.escape(desc, quote=True), r=r, v=V, seat=seat, nav=nav, body=body, gate=('' if path else '<link rel="stylesheet" href="https://elevat.ing/css/gate.css?v=16">\n<script src="https://elevat.ing/js/gate-v15.js?v=1"></script>\n'))
+""" % dict(title=html.escape(title), desc=html.escape(desc, quote=True), r=r, v=V, seat=seat, nav=nav, body=body, gate=('' if path else '<link rel="stylesheet" href="https://elevat.ing/css/gate.css?v=17">\n<script src="https://elevat.ing/js/gate-v16.js?v=1"></script>\n'))
     txt = re.sub(r"<script.*?</script>|<style.*?</style>", "", out, flags=re.S)
     assert "–" not in txt and "—" not in txt, path
     assert not re.search(r"[.>]\s+And\s", txt), path
