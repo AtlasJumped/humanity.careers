@@ -60,7 +60,7 @@ def page(path, title, desc, body, seat=""):
 <script src="%(r)shmr-dock.js?v=6.12.5" data-site="humanity.careers" defer></script>
 %(gate)s</body>
 </html>
-""" % dict(title=html.escape(title), desc=html.escape(desc, quote=True), r=r, v=V, seat=seat, nav=nav, body=body, gate=('' if path else '<link rel="stylesheet" href="https://elevat.ing/css/gate.css?v=22">\n<script src="https://elevat.ing/js/gate-v21.js?v=1"></script>\n'))
+""" % dict(title=html.escape(title), desc=html.escape(desc, quote=True), r=r, v=V, seat=seat, nav=nav, body=body, gate=('' if path else '<link rel="stylesheet" href="https://elevat.ing/css/gate.css?v=22">\n<script src="https://elevat.ing/js/gate-v21.js?v=2"></script>\n'))
     txt = re.sub(r"<script.*?</script>|<style.*?</style>", "", out, flags=re.S)
     assert "–" not in txt and "—" not in txt, path
     assert not re.search(r"[.>]\s+And\s", txt), path
